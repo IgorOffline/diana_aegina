@@ -1,0 +1,4 @@
+main
+di
+  call print_line with s: "hello_world"_str
+do main

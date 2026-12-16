@@ -1,0 +1,25 @@
+# Builds the generated Rust in antlr_output/, e.g. `cargo run --bin gfx_basic`
+[package]
+name = "diana_aegina"
+version = "0.1.0"
+edition = "2024"
+publish = false
+autobins = false
+
+[dependencies]
+pollster = "1.0.3"
+# No default features: Vulkan is the only backend compiled in
+wgpu = { version = "31.0.1", default-features = false, features = ["std", "vulkan"] }
+winit = "0.30.13"
+
+[[bin]]
+name = "gfx_basic"
+path = "antlr_output/gfx_basic.rs"
+
+[[bin]]
+name = "hello_world"
+path = "antlr_output/hello_world.rs"
+
+[[bin]]
+name = "number"
+path = "antlr_output/number.rs"

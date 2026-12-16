@@ -1,0 +1,5 @@
+main
+di
+  val number to 10_i32
+  call print_line with s: number as str
+do main

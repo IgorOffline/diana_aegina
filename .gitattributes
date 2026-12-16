@@ -1,0 +1,5 @@
+*.diana text eol=lf linguist-language=COBOL linguist-detectable
+
+antlr_output/*.sha256 linguist-vendored linguist-generated
+
+LICENSE linguist-documentation
